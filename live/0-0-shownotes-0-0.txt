@@ -1,439 +1,89 @@
-The VR Late Show - November 21st 2026
-Episode #104
+The VR Late Show (relaunch)
+(Tentative) November 28th 2026
+Episode #105
 
-=> Opening Act  - 10 mins
+=> Opening Act  - 5 mins
 => Host Intros - 1 min
-=> Upvote world, join the groups, etc... - 1 min
-=> Socials & Picture - 5 mins
-=> Interview with CyberVines - 10 mins
-=> Top Ten - 2-3 mins
-=> New Tech/Games - 5 mins
-=> Dear kitty (terrible advice) - 5-10 mins
-=> Liar Liar - 10 mins
-=> Unhinged Missed Connections - 5-10 mins
-=> Picture - 5 mins
-=> Sign off - This has been The VR Late Show. Until next time... Reconsider your life choices.
-=> Divine's song - 5 mins
+=> Socials & Picture - 5 mins 
+=> Interview with Cause - 10 mins
+=> The Dating Game - 10 mins
+=> Sell It In A Minute - 5 mins
+=> The Human Translation Guide ADHD Edition - 5 nubs
+=> Unhinged Avatar In The Street - 10 mins
+=> Statics Hot Mic - 5 mins
+=> Google or Bigjon - 10 mins
+=> Picture - 5 
+=> Sign off -  This has been The VR Late Show. Until next time ... we've done enough damage.
 
-Game winners: BigRadz67, Glenn, KrayKray, JoeBlinky
+Game winners: BigRadz67, Glenn, KrayKray, JoeBlinky, netguy503, mikeboutquest1,
 
--------------------------------------
-You ever work for someone who thinks they know everything but somehow manages to mess up literally everything they touch? That’s my boss. Every shift with him feels like an interactive tutorial on “How Not to Restaurant.”
+------------------------------------------------
 
-One day he’s talking to me, trying to look all in charge, and mid-sentence he drops actual silverware straight into a takeout bag. Like full-on fork, knife, spoon. I’m watching it happen like, “Ah yes, nothing says ‘to-go order’ like cutlery that could stab a small child.”
+Cause Interview
 
-I tell him, “You just put silverware in that bag.”
-He looks at me completely serious and says, “No, I didn’t.”
-Buddy… it’s clinking. The bag sounds like a wind chime in a hurricane.
+1. So, looking into your background, you've done photography, filmmaking, music, puppetry, voice acting, and a whole bunch of other creative things. How did all of that eventually lead you into virtual reality, and was there a particular moment when you realized this was something you really wanted to pursue?
 
-Later he tells me to pack up the drive-thru orders, so I grab all the food and all the chits. He immediately goes, “If you were gonna do that, I would’ve bagged it myself. You’re confusing me. You’re going to get confused.”
+2. You were actually there for the final moments of AltspaceVR when it shut down in 2023, and now here we are, watching it come back to life. What was that experience like for you, and what does it mean to have Altspace getting a second chance
 
-I look him dead in the eyes and say, “I’m not confused.” Then I walk away like I just solved world peace… for about four seconds until he forgets to put a sandwich on an order.
+3. You've worked on some pretty incredible projects, but Ship Happens was something a little different, taking you into creating a full interactive game. Where did that idea come from, and what's been the biggest surprise for you since releasing it and seeing the response it's received
 
-He slows everyone down so bad ticket times double, he forgets stuff on plates, forgets items in takeout bags. And when people call back to complain, he’s all, “I don’t know how that happened.”
-Yeah you do, Sherlock. You happened.
+4. Okay, I have to ask about some of the crazier things you've created. I discovered that you've built a flying saucer nightclub that you literally set on fire in VR, and you've worked on a comedy club where comedians can be dropped through a trapdoor if they bomb. What's the most ridiculous idea you've ever brought to life in virtual reality, and did it actually turn out the way you expected?
 
-So yeah, if you ever wonder how the food comes out wrong… just remember, it’s not you. It’s him. And somehow we all survive to serve another order.
+5. You've created everything from educational experiences and major events to places where people can just get together and have a good time. When you look back at everything you've done, what has been the most meaningful or rewarding part of it for you? Is there a particular moment or experience that really stands out?
 
-You ever have a customer that just… exists to ruin your day? I had this one, let’s call her Methany, because the vibes were strong. She was a semi-regular, always weird, always dramatic. One day she comes in, gets her order, leaves, and then comes back swearing we forgot part of it.
+Before we let you go, Cause, where do you see social VR heading over the next few years? What are you most excited about?
 
-I bagged that order myself. I checked off every single item on the receipt as I packed it. I know damn well nothing was missing. But Methany was convinced I was running some kind of restaurant conspiracy.
+-------------------------------------------
+The Dating Game
 
-So I go to the back to “view the footage,” which, in my world, meant calling the police, because she’s yelling, throwing things, and some other idiot customer decided they were going to defend her… like I needed backup from the peanut gallery.
+* If we're on a first date and the restaurant catches on fire, are you grabbing my hand, grabbing the breadsticks, or leaving me behind as a distraction?
 
-Methany starts grabbing stuff off the counter and hurling it, threatening to call the police on us. I just calmly tell her, “Yeah, the police are on their way, by the way.” She disappears. For a few days. I think, finally, peace.
+* What is a completely legal red flag you have that I wouldn't find out about until we've been dating for six months?"
 
-Then she comes back to “apologize.” Turns out she found the missing item… on the floor of her car.
+* If my parents hate you five minutes into meeting you, what is your immediate game plan to win them over—or are we faking our deaths and moving to a new state?
 
-I never served her again. And honestly, she was just the cherry on top of the daily chaos sundae. Between a boss who forgets sandwiches, puts silverware in takeout bags, and customers who think screaming makes food taste better, Methany was basically a training exercise in human insanity.
-
-And the best part? You earned your survival badge. You earned your emergency chocolate ration. Congratulations, you leveled up in human chaos… and unlocked the “Why am I still here?” achievement.
+* Suppose we're three months into dating and I wake you up at 3:00 AM to help me bury a suspiciously large rug in the backyard—what is your first question, and are you bringing a shovel? 
 
 
-
---------------------------------------
-Cybervines Interview
-
-1. You've got a pretty extensive background in technology, well beyond virtual reality. So I'm curious, what originally brought you into social VR, and what was it about Altspace that made you want to become part of the community?
-
-2. You've created the AltVR HouseParty space, and you've been working on features like HouseParty TV. But beyond the technology itself, what do you think makes a great virtual gathering? What turns a bunch of avatars in a room into an actual experience people want to come back to?
-
-3. You've been exploring some interesting ideas around live entertainment, including bringing local bar bands into VR. What inspired that idea, and what do you think virtual reality could offer musicians and audiences that traditional venues can't?
-
-4. One of the things you sent me was SynBioBeta, which is a pretty unexpected direction from what we normally talk about on the show! Can you explain a little more about that and how it ties into your brand?
-
-5. You've obviously got a lot of ideas and projects on the go, but I want to get away from the technology for a minute. What's been the most memorable or unexpected experience you've had with someone in virtual reality, something that really reminded you why these communities matter?
-
-* I understand you've got an experience you would like to share with everyone after the show, tell us a little bit about that before we let you go.
-
----------------------------------------
-Top Ten
-
-**PANDA** 
-And now, ladies and gentlemen, it's time for our Late Show Top Ten!
-
-Tonight's topic...
-
-Top Ten Signs You've Been Spending Too Much Time in VR
-
-**KITTY* 
-
-Number 10 - You've spent more money dressing an avatar that doesn't actually exist than you've spent on real clothes in the last six months.
-
-Number 9 - You recognize all your friends by their voices, but if you passed them in Walmart, you'd have absolutely no idea who they were.
-
-Number 8 - You've yelled "WHO THE HELL IS BREATHING INTO THEIR MIC?!" more times than you've said "I love you" this year.
-
-Number 7 - You've spent four thousand dollars on VR equipment so you can sit in a virtual bar and complain about being broke.
-
-Number 6 - Your doctor asks if you get regular exercise, and you proudly tell him you dance four nights a week.
-
-He asks what gym you belong to.
-
-You say, "Well, technically, it's my bedroom."
-
-Number 5 - You've attended more virtual weddings than real ones, and somehow the divorce rate is even higher.
-
-Number 4 - Your partner asks if the two of you can have some private time together, and you ask, "Invite only or friends plus?"
-
-Number 3 - You've told a complete stranger named MurderBunny420 your deepest, darkest secrets, but you refuse to give your real name to the pizza delivery guy.
-
-Number 2 - You own three virtual mansions, two nightclubs, a yacht, and an entire tropical island. In real life, you're sitting on a folding chair beside a laundry basket.
-
-**AND THE NUMBER ONE SIGN YOU'VE BEEN SPENDING WAY TOO MUCH TIME IN VR...**
-
-Your family finally stages an intervention. And the first thing you ask is...
-
-"Is there an event link, or do I have to open a portal?"
-
-Thank you, everybody! That's your Late Show Top Ten!
-
-----------------------------------------
-
-New Tech/Games 
-
-New Cars
-* Tesla’s new flying car
-* Porsche
-
-New games
-* Gta 6 
-* Fable 
-* Skyrim
-* The Witcher
-
-New movies
-* Dune
-* Avengers doom day
-* White chicks
-* The Grinch
-
------------------------------------------
-
-Dear kitty: Terrible Advice for Terrible People
-
-Welcome to Dear kitty, the advice column where people send me their problems and I make them significantly worse.
-
-Now, I should probably mention that I am not a licensed therapist, relationship counsellor, or qualified professional of any kind. I'm just a woman with a microphone, an opinion, and absolutely no business giving anybody life advice.
-
-So, with that in mind, let's see whose life we're ruining today!
-
-**DAN:** (FEMALE)
-
-Dear Kitty,
-
-My boyfriend spends sixteen hours a day gaming. He can build an entire automated chicken farm in Minecraft, but somehow he doesn't know how to load the dishwasher.
-
-Yesterday he told me he wasn't sure where the clean plates went. We've lived together for seven years. How do I get him to help around the house?
-
-Sincerely, Living with a Legendary Idiot.
+-------------------------------------------
+The Human Translation Guide ADHD Edition
 
 **KITTY:**
 
-Dear Legendary Idiot's Girlfriend,
+Some of you probably know I have inattentive ADHD. Which basically means I can look like I'm paying attention while my brain has quietly left the building.
 
-Your boyfriend has mastered electricity, engineering, resource management, and the reproductive habits of digital livestock.
+Now, BigJon? BigJon has ADHD Premium Platinum Deluxe. Every expansion pack installed, all the bonus features unlocked, and apparently the subscription renews automatically.
 
-I promise you, the man understands plates. Here's what you're going to do. Turn the household chores into an RPG.
+I'm also an IRL introvert, which means peopling in the wild is HARD. I like people. I really do. I just prefer them in small doses, preferably from the comfort of my own home, with the option to mute them.
 
-Leave little quest markers around the house. Every time he picks up a sock, he gets five experience points. Every time he washes a dish, he unlocks a new achievement.
+This is The Human Translation Guide ADHD Edition
 
-"Congratulations! You've unlocked BASIC HUMAN FUNCTIONING!"
+1. "Yes, I'm listening!"
 
-And when he finally cleans the bathroom, you can reward him with the rarest achievement of all. A girlfriend who doesn't want to murder him.
+**TRANSLATION:** I WAS listening! I was actually doing really well! But then somebody started talking behind you, and my brain switched conversations without asking permission. Or you said something that reminded me of something else, and now I'm thinking about THAT. And don't even get me started on trying to read something while you're talking. The second I start reading, my ears apparently resign. No notice, no severance, they're just GONE. So now you're looking at me, waiting for an answer, and I have two choices. Admit I missed everything you just said, AGAIN, or confidently say "Absolutely!" and pray you weren't asking me to help you move.
 
-**DAN:** (EITHER)
+2. "Sorry, I forgot to text you back!"
 
-Dear Kitty,
+**TRANSLATION:** I saw your message. I read your message. I even composed a really thoughtful response. In my head. Then I got distracted and completely forgot to send it. Now it's been six days, and every day that goes by makes it harder to reply. At this point, I'm convinced you probably think I hate you. Meanwhile, I've thought about replying to you at least thirty-seven times. I've spent more time stressing about this text than it would've taken to drive to your house and tell you in person. Which obviously I'm not going to do, because that would involve leaving the house.
 
-I have a friend who refuses to text. Instead, he sends me voice messages. Not short ones, either. I'm talking eight, nine, sometimes twelve minutes long.
+3. "I'm not really a phone person."
 
-Half the message is him forgetting what he was talking about. Last week I listened to him make a sandwich, yell at his dog, and apparently take a piss. When I ask him to just text me, he says I'm not appreciating authentic communication. What should I do?
+**TRANSLATION:** I love talking to you! I just need to know we're going to be talking first. If you call me unexpectedly, I'm going to stare at that ringing phone like it's a bomb somebody left on my kitchen counter. I need time to mentally prepare for a phone call. You can't just ambush me with a conversation! So I'll watch it ring, wait until it stops, and immediately text you, "Hey! Sorry I missed your call! What's up?" I DIDN'T MISS IT. I WATCHED THE WHOLE THING HAPPEN. I just prefer my conversations to come with a warning label.
 
-Sincerely, Trapped in a Podcast.
+4. "Oh, we should definitely hang out sometime!"
 
-**KITTY:**
+**TRANSLATION:** I genuinely mean that. I like you. I enjoy your company. I would absolutely love to spend time with you. Just preferably not today. Or tomorrow. Actually, this weekend's not looking great either. And if we do make plans, there's a very good chance I'll spend the entire day dreading them, have a fantastic time once I get there, and then need three business days to recover. But if YOU cancel? Oh, sweetheart. That's better than sex.
 
-Dear Trapped,
+5. "I'm just going to do one quick thing."
 
-You don't have a friend. You have a podcast subscription you never agreed to. It's time to fight fire with fire. The next time he sends you a twelve-minute voice message, respond with a forty-minute recording of your washing machine.
+**TRANSLATION:** I was just going to get a glass of water. That's it. But when I got to the kitchen, I noticed something that needed cleaning. So I went to grab the cleaning supplies, found a bag of stuff I'd been meaning to donate, and started going through it. Then I found a charger I'd been looking for, so obviously I had to see if it still worked. Fast-forward an hour, I'm on the floor behind the television with a flashlight, surrounded by cables, trying to figure out which one goes where. I'm still thirsty, the kitchen's a mess, and somehow I've disconnected the entire house from the internet. But hey, I FOUND THE CHARGER!
 
-No explanation. No introduction. Just forty uninterrupted minutes of the spin cycle. If he complains, tell him it's an immersive audio experience about your emotional journey through fabric softener. And if that doesn't work, start sending him dramatic readings of your grocery receipts.
+6. "I'll be ready in five minutes!"
 
-"One cucumber. Two dollars and forty-nine cents. WHY HATH YOU FORSAKEN ME, SOBEYS?!" He'll learn to text.
+**TRANSLATION:** Okay, first of all, I genuinely BELIEVE I'll be ready in five minutes. That's the important part. Unfortunately, I still need to find my keys, figure out where I put my phone, and remember what I went upstairs for. Oh, and now that I'm finally dressed, I've suddenly remembered there's something I absolutely HAVE to do before we leave. Is it important? Probably not. Could it wait? Absolutely. Am I going to do it anyway? You bet. And please stop asking if I'm ready. Every time you ask, I have to stop what I'm doing to explain why I'm not ready, and now we're BOTH responsible for being late.
 
-**DAN:** (EITHER)
+7. "I'm fine with whatever you want to do."
 
-Dear Kitty,
+**TRANSLATION:** Please, for the love of everything, just make a decision. I've spent the entire day trying to convince my brain to do things that other people apparently just DO. My decision-making department is closed. Everyone's gone home. There's a little sign on the door that says, "Please try again tomorrow." So when I say I don't care what we do, I genuinely mean it. Just pick something. But not THAT. Or that. Actually, I don't really feel like doing that either. Look, I don't want to make the decision. I want YOU to magically figure out what I would have decided if I had the energy to decide it myself. Is that really so much to ask?
 
-I met the most amazing man in VR. He's charming, romantic, and tells me I'm his soulmate. He says he owns six properties, he's financially independent, and he's an entrepreneur.
-
-Unfortunately, all six properties are virtual worlds, his business is selling avatar textures, and when I asked where he lives, he said, "Physically or spiritually?"
-
-We've been together three months, and I've still never seen his face. Am I being too suspicious?
-
-Sincerely, Virtually in Love.
-
-**KITTY:**
-
-Dear Virtually in Love,
-
-First of all, congratulations on your relationship with what might be three raccoons operating a headset. I'm sure his six properties are lovely, but unless the bank has started accepting Unity assets as collateral, I'm not sure you're marrying into money.
-
-Now, there's nothing wrong with meeting someone in VR. Some amazing relationships have started that way. But there's mysterious, and then there's "I'm dating a man whose entire legal identity is a purple dragon named DaddyThunder69."
-
-Here's my suggestion. Ask him one very simple question. "What do you do when your headset battery dies?" If he says, "Usually I go upstairs and spend some time with my wife and kids," congratulations!
-
-You've just discovered his seventh property. The doghouse he's about to be living in.
-
-**DAN:** (FEMALE)
-
-Dear Kitty,
-
-My friend is getting married in VR and asked me to be her maid of honour. I thought that sounded fun.
-
-Now she wants me to organize six rehearsals, coordinate thirty guests, arrange the music, settle an argument between her and the groom's ex, and somehow build an entire wedding chapel.
-
-Yesterday she threatened to replace me because I didn't like her choice of virtual flowers. Am I a bad friend for wanting to quit?
-
-Sincerely, Bridesmaid.exe Has Stopped Working.
-
-**KITTY:**
-
-Dear Bridesmaid,
-
-Let me get this straight.
-
-You're planning a wedding, mediating relationship disputes, managing thirty people, and doing virtual construction work? For free?
-
-Sweetheart, you're not a maid of honour. You're an unpaid wedding planner with Stockholm syndrome. Here's what you need to do. Send the bride an invoice. Include separate charges for event management, emotional damages, and emergency bullshit removal.
-
-Add an extra five hundred dollars for every time you've heard the words "It's MY special day!" And if she threatens to replace you again, tell her that's perfectly fine. You wish her and her future ex-husband a lifetime of virtual happiness. Or at least until someone forgets to renew the server.
-
-**DAN:** (EITHER)
-
-Dear Kitty,
-
-My girlfriend says I have a problem with VR. Every night I promise I'll log off by eleven, but somehow it's four in the morning before I finally get to bed. Last night I spent forty-five minutes saying goodbye to the same five people.
-
-I know I should probably cut back, but I really don't think I have a problem. What do you think?
-
-Sincerely, Just Five More Minutes.
-
-**KITTY:**
-
-Dear Five More Minutes,
-
-I think you have a problem. But not the one you think. Your problem is that you apparently believe every time you leave a virtual room, you're departing on the Titanic. You don't need to personally address every single passenger.
-
-You don't need to tell people how much they mean to you. You don't need one final hug. And you certainly don't need to announce your departure, then spend another two hours discussing the departure.
-
-Here's what you do. At eleven o'clock, say, "Goodnight, everybody!" And then... This is the important part...
-
-TURN THE HEADSET OFF!
-
-I know. Revolutionary concept. If you absolutely must make a big emotional farewell, record one in advance and play it every night. Include some sad violin music. Maybe a slideshow. A few photographs of the good times.
-
-And remember, these people are not witnessing your final moments on Earth. You're going to see them again tomorrow. Probably at eight in the morning, because none of you have gone to bed.
-
-**KITTY:**
-
-Well, that's all the terrible advice we have time for tonight.
-
-Remember, if you're having relationship problems, friendship problems, or just generally making questionable life choices, Dear Kitty is here to help.
-
-**DAN:**
-
-Or make things worse. There's really no quality control.
-
-Until next time, make good choices. Or don't.
-
-------------------------------------------
-Liar Liar 
-
-Does Hawaiia boil their pizza?
-
-Armoured truck is open. Do you take the money or leave it?
-
-Baby has a unopened lollipop. What do you do?
- 
-If you are wizard and you could do the unforgettable curses would you do them?
-
-------------------------------------------
-
-Missed Connections: The Unhinged Edition
-
-**KITTY (opening):**
-You know, sometimes love finds us in the most unexpected places.
-
-At a party. In a nightclub. Standing in line for a coffee. Or in a virtual world, where the person you've fallen desperately in love with might actually be a forty-seven-year-old man sitting in his underwear eating Doritos.
-
-**PANDA:**
-Tonight, we're exploring the beautiful, romantic, and occasionally deeply disturbing world of missed connections.
-
-These are the stories of people who almost found love.
-
-And after hearing them, I think you'll understand why they probably didn't.
-
-**KITTY:**
-To the handsome man in the tuxedo standing near the virtual buffet last Saturday...
-
-You were looking incredibly sophisticated. I was the woman in the red dress attempting to eat a block of cheese without taking off my headset.
-
-When my microphone accidentally picked up the sound of me chewing, you said, "Is somebody eating?"
-
-I said, "Somebody's living." You laughed. I laughed. And then my headset fell directly into the cheese. I haven't stopped thinking about you. If you're out there, please get in touch. I'll bring the crackers.
-
-**PANDA**
-So let me get this straight. She was aggressively eating cheese, making questionable noises into her microphone, and ended up face-first in a block of cheddar? Somebody needs an adult...
-
-**KITTY:**
-To the beautiful woman I met on the dance floor...
-
-You said you loved how mysterious and quiet I was. The truth is, my microphone was broken. You said you loved how I stood completely still and just watched you. My controllers were dead.
-
-And when you told me you'd never met someone with such an intense, smouldering stare... My headset had frozen. I wanted to tell you how I felt, but my battery died.
-
-Please find me. You're the only person who's ever mistaken catastrophic hardware failure for sex appeal.
-
-**PANDA:** 
-He couldn't speak, couldn't move, and ran out of juice after five minutes? That's not your dream man. That's a vibrator with a warranty issue.
-
-**KITTY:**
-To the man with the impossibly deep voice at the party last night...
-
-You walked into the room and simply said, "Testing. One. Two." At that exact moment, six women stopped talking. Three changed their relationship status. One audibly whispered, "Daddy?"
-
-I don't know your name. I don't know what you look like. I don't even know if you're single. But I do know that when you said, "Can everybody hear me?" I nearly proposed. Please contact me.
-
-**PANDA**
-Ladies, the man was just testing his microphone!
-
-At this point, he could read the terms and conditions of a software update and half the room would be moaning, "Don't stop, I'm almost there!"
-
-**KITTY:**
-To the beautiful woman in the front row of my open mic performance...
-
-I could tell you were captivated by my poetry. When I began my fourteen-minute spoken-word piece about my divorce and the emotional symbolism of a broken ethernet cable, you seemed deeply moved.
-
-When I reached the section where I compared my ex-wife to an outdated router, you began shaking your head. I know. Powerful stuff. And when you finally stood up and walked away, I could see the emotions had become overwhelming.
-
-If you're reading this, I would love to perform the extended twenty-seven-minute version for you.
-
-**PANDA:**
-Sir. She wasn't overwhelmed by emotion. She was looking for the exit. And I'm pretty sure the broken ethernet cable was trying to leave too.
-
-**KITTY:**
-To the mysterious woman I met beneath the virtual moon...
-
-You told me you were an eight-hundred-year-old demon queen, ruler of the underworld, and destroyer of mortal souls. I was intimidated. But also strangely aroused.
-
-We danced beneath the stars. You spoke of ancient prophecies. You promised me immortality. Then your husband walked into the room and yelled, "Linda! Did you remember to put the chicken in the air fryer?"
-
-And you screamed, "GO AWAY, GARY, I'M BUSY!"
-
-Linda... If you're reading this, I don't care that you're not really a demon queen. Any woman who can command the armies of hell and make crispy potatoes is the woman for me.
-
-**PANDA:**
-I'm rooting for these two. Although I'm a little concerned about Gary.
-
-**KITTY:**
-To the man whose microphone was accidentally open at two in the morning...
-
-I heard everything. I heard you put bread in the toaster. I heard you wait. And then I heard you scream, "YOU BURNT THE BREAD AGAIN, YOU USELESS PIECE OF CRAP!"
-
-You proceeded to have a full-blown argument with your toaster. You accused it of betraying you. You demanded an apology. At one point, you threatened to replace it with an air fryer.
-
-I've never witnessed a man so passionate about breakfast. If you're single, please reach out. I want someone who fights that hard for the things he loves.
-
-**PANDA:**
-If that's how he reacts when something gets a little too hot, I'd be careful. The man can't even handle two minutes of heat without losing his mind.
-
-**KITTY:**
-To the handsome stranger sitting alone at the nightclub...
-
-I swear I wasn't trying to sit on your lap. My playspace moved. One moment I was dancing, and the next my avatar was straddling your face. I panicked. You panicked.
-
-I tried to stand up, but my tracking glitched, and somehow I ended up upside down with my legs sticking through your head. You whispered, "This is the most action I've had in six months."
-
-And I knew. I knew right then. You were the one. Please find me. I've since recalibrated my tracking, but I'm willing to break it again for you.
-
-**PANDA**
-You know, most people meet their soulmate through mutual friends, dating apps, or shared interests. This woman met hers through a series of technical failures that would normally require a support ticket.
-
-**KITTY:**
-To the kind, patient stranger who spent three hours helping me fix my avatar... You walked me through every step. You never raised your voice. You didn't laugh when I accidentally deleted the entire project.
-
-You calmly explained what I needed to do, even when I asked the same question seventeen times. And when I finally got everything working, you simply said, "Glad I could help," and disappeared into the night.
-
-I don't know if you're single. I don't even know your real name. But I am prepared to marry you. I've never met a person who could troubleshoot Unity without making me feel like a complete idiot.
-
-Please find me. Our children will be beautiful. And hopefully know how to read error messages.
-
-**PANDA:**
-Forget flowers and chocolates. The hottest thing a man can say these days is, "Don't worry, I've already fixed it."
-
-
-**KITTY:**
-To the person I met in the original Altspace all those years ago...
-
-You said you were going to the bathroom and you'd be right back. I believed you. I waited. The party ended. The world emptied. The platform eventually shut down. Years passed.
-
-People moved on. Entire communities rebuilt themselves. And now, Altspace has returned. So I'm writing this in the hopes that you'll finally see it. WHERE THE HELL ARE YOU? DID YOU FALL IN?
-
-**PANDA:**
-Either this person has the worst case of constipation in human history... Or they figured out how to leave a party without spending forty-five minutes saying goodbye to everyone.
-
-**KITTY:**
-To the handsome stranger who pretended to be my boyfriend at a party last Saturday...
-
-You have no idea how grateful I am. He'd trapped me for forty-five minutes mansplaining feminism to me. At one point, he actually said, "You women would get a lot further if you'd just listen to us."
-
-I was desperate. So when I saw you standing nearby, I ran over, grabbed your arm, and shouted, "BABE! THERE YOU ARE!" Without missing a beat, you wrapped your arm around me and said, "Honey, we need to go. The babysitter just called."
-
-I played along. "Oh no! Is little Jimothy okay?"
-
-You looked me dead in the eyes and said, "Jimothy's fine. It's the twins we're worried about." THE TWINS?!
-
-By the time we escaped, we'd apparently been married twelve years, had three children, and were in couples counselling because you couldn't keep your hands off the neighbour.
-
-Please find me.
-
-
-**PANDA:**
-And somewhere out there, that first guy is telling his friends, "We really hit it off, but her husband got jealous." Sir, she invented THREE CHILDREN just to get away from you.
-
-**KITTY:**
-Well, there you have it, folks! Ten beautiful reminders that love can find you anywhere. Sometimes it's love at first sight. Sometimes it's a technical malfunction. And sometimes you're so desperate to escape a conversation that you accidentally end up married with three kids.
-
-**PANDA**
-And if you recognized yourself in any of these missed connections, congratulations! Or seek professional help.
-
-**KITTY**
-Or both. Definitely both.
-
-----------------------------------------
-**KITTY**
-This has been The VR Late Show. Until next time... 
-**PANDA**
-Reconsider your life choices.
+----------------------------------------------------------
