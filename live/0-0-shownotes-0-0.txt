@@ -1,87 +1,81 @@
-The VR Late Show (relaunch)
-(Tentative) November 28th 2026
-Episode #105
+The VR Late Show - Sleepover Edition
+December 5th 2026
+Episode #106
 
-=> Opening Act  - 5 mins
+=> Opening Act - PinkObsidian - 10 mins
 => Host Intros - 1 min
 => Socials & Picture - 5 mins 
-=> Interview with Cause - 10 mins
-=> The Dating Game - 10 mins
-=> The Human Translation Guide ADHD Edition - 5 nubs
-=> Unhinged Avatar In The Street - 10 mins
-=> Google or Bigjon - 10 mins
+=> Interview with MysterySteve - 10 mins
+=> Announce AI Art Contest w/CaptnDan - 5 mins
+=> GenX Trivia - 5-10 mins
+=> WhoDoctorK9 - VR journey from cardboard to steam frame - 5 mins
+=> Statics Hot Mic - 5 mins
 => Picture - 5 
-=> Sign off -  This has been The VR Late Show. Until next time ... we've done enough damage.
+=> Sign off - This has been The VR Late Show. Until next time... Reconsider your life choices.
 
-Game winners: BigRadz67, Glenn, KrayKray, JoeBlinky, netguy503, mikeboutquest1,
-
-------------------------------------------------
-
-Cause Interview
-
-1. So, looking into your background, you've done photography, filmmaking, music, puppetry, voice acting, and a whole bunch of other creative things. How did all of that eventually lead you into virtual reality, and was there a particular moment when you realized this was something you really wanted to pursue?
-
-2. You were actually there for the final moments of AltspaceVR when it shut down in 2023, and now here we are, watching it come back to life. What was that experience like for you, and what does it mean to have Altspace getting a second chance
-
-3. You've worked on some pretty incredible projects, but Ship Happens was something a little different, taking you into creating a full interactive game. Where did that idea come from, and what's been the biggest surprise for you since releasing it and seeing the response it's received
-
-4. Okay, I have to ask about some of the crazier things you've created. I discovered that you've built a flying saucer nightclub that you literally set on fire in VR, and you've worked on a comedy club where comedians can be dropped through a trapdoor if they bomb. What's the most ridiculous idea you've ever brought to life in virtual reality, and did it actually turn out the way you expected?
-
-5. You've created everything from educational experiences and major events to places where people can just get together and have a good time. When you look back at everything you've done, what has been the most meaningful or rewarding part of it for you? Is there a particular moment or experience that really stands out?
-
-Before we let you go, Cause, where do you see social VR heading over the next few years? What are you most excited about?
+Game winners: BigRadz67, Glenn, KrayKray, JoeBlinky, netguy503, mikeboutquest1, Tattt2me,
 
 -------------------------------------------
-The Dating Game
 
-* If we're on a first date and the restaurant catches on fire, are you grabbing my hand, grabbing the breadsticks, or leaving me behind as a distraction?
+Mystery Steve Interview
 
-* What is a completely legal red flag you have that I wouldn't find out about until we've been dating for six months?"
+* Back in 2020, you recorded a podcast episode about performing stand-up comedy for the first time in AltspaceVR. What initially drew you to performing in social VR, and how has your relationship with comedy evolved since then?
 
-* If my parents hate you five minutes into meeting you, what is your immediate game plan to win them over—or are we faking our deaths and moving to a new state?
+* You've spent time both onstage and behind the scenes producing and moderating VR events. What's something that audiences rarely appreciate about what goes into putting on a successful event, and have you ever had a spectacular "the show must go on" moment?
 
-* Suppose we're three months into dating and I wake you up at 3:00 AM to help me bury a suspiciously large rug in the backyard—what is your first question, and are you bringing a shovel? 
+* You mentioned an interest in comedy theory and ethics. Comedy often pushes boundaries, and improv doesn't necessarily give you time to think before you speak. Where do you personally draw the line between challenging an audience and crossing a line?
 
+* As a cartoonist with a passion for animation, you've expressed some strong views about AI-generated art. Beyond the debate around copyright and ownership, what do you think we risk losing when human creativity is replaced by generated content?
 
--------------------------------------------
-The Human Translation Guide ADHD Edition
+* Having experienced the original AltspaceVR and spent years exploring what entertainment can look like in a virtual space, where do you see social VR heading, and what would you love to see creators do with it that we haven't really explored yet?
 
-**KITTY:**
+Potential bonus question, depending on how we're doing with time: 
 
-Some of you probably know I have inattentive ADHD. Which basically means I can look like I'm paying attention while my brain has quietly left the building.
+* If your life were an animated movie and you could choose any composer to write the orchestral soundtrack, who would you choose, and what kind of movie would we be watching?
 
-Now, BigJon? BigJon has ADHD Premium Platinum Deluxe. Every expansion pack installed, all the bonus features unlocked, and apparently the subscription renews automatically.
+-----------------------------------------------
+Gen X Trivia: The 80s Edition
 
-I'm also an IRL introvert, which means peopling in the wild is HARD. I like people. I really do. I just prefer them in small doses, preferably from the comfort of my own home, with the option to mute them.
+Question: What soft drink was Michael Jackson filming a commercial for when his hair caught fire in 1984?
+Answer: Pepsi
 
-This is The Human Translation Guide ADHD Edition
+Question: What pizza chain told us to "Avoid the Noid"?
+Answer: Domino's
 
-1. "Yes, I'm listening!"
+Question: What was the first music video ever played on MTV?
+Answer: Video Killed the Radio Star
 
-**TRANSLATION:** I WAS listening! I was actually doing really well! But then somebody started talking behind you, and my brain switched conversations without asking permission. Or you said something that reminded me of something else, and now I'm thinking about THAT. And don't even get me started on trying to read something while you're talking. The second I start reading, my ears apparently resign. No notice, no severance, they're just GONE. So now you're looking at me, waiting for an answer, and I have two choices. Admit I missed everything you just said, AGAIN, or confidently say "Absolutely!" and pray you weren't asking me to help you move.
+Question: What dolls caused shopping frenzies during the Christmas season of 1983?
+Answer: Cabbage Patch Kids
 
-2. "Sorry, I forgot to text you back!"
+Question: What Canadian band gave us the 1982 hit "The Safety Dance"?
+Answer: Men Without Hats
 
-**TRANSLATION:** I saw your message. I read your message. I even composed a really thoughtful response. In my head. Then I got distracted and completely forgot to send it. Now it's been six days, and every day that goes by makes it harder to reply. At this point, I'm convinced you probably think I hate you. Meanwhile, I've thought about replying to you at least thirty-seven times. I've spent more time stressing about this text than it would've taken to drive to your house and tell you in person. Which obviously I'm not going to do, because that would involve leaving the house.
+Question: What candy was used to lure E.T. out of hiding?
+Answer: Reese's Pieces
 
-3. "I'm not really a phone person."
+Question: What fast-food chain popularized the catchphrase "Where's the beef?"
+Answer: Wendy's
 
-**TRANSLATION:** I love talking to you! I just need to know we're going to be talking first. If you call me unexpectedly, I'm going to stare at that ringing phone like it's a bomb somebody left on my kitchen counter. I need time to mentally prepare for a phone call. You can't just ambush me with a conversation! So I'll watch it ring, wait until it stops, and immediately text you, "Hey! Sorry I missed your call! What's up?" I DIDN'T MISS IT. I WATCHED THE WHOLE THING HAPPEN. I just prefer my conversations to come with a warning label.
+Question: In the popular 80s sitcom ALF, what did ALF stand for?
+Answer: Alien Life Form
 
-4. "Oh, we should definitely hang out sometime!"
+Question: What kind of car was turned into a time machine in Back to the Future?
+Answer: DeLorean
 
-**TRANSLATION:** I genuinely mean that. I like you. I enjoy your company. I would absolutely love to spend time with you. Just preferably not today. Or tomorrow. Actually, this weekend's not looking great either. And if we do make plans, there's a very good chance I'll spend the entire day dreading them, have a fantastic time once I get there, and then need three business days to recover. But if YOU cancel? Oh, sweetheart. That's better than sex.
+Question: What talking teddy bear used cassette tapes to tell children stories?
+Answer: Teddy Ruxpin
 
-5. "I'm just going to do one quick thing."
+--------------------------------------------------
 
-**TRANSLATION:** I was just going to get a glass of water. That's it. But when I got to the kitchen, I noticed something that needed cleaning. So I went to grab the cleaning supplies, found a bag of stuff I'd been meaning to donate, and started going through it. Then I found a charger I'd been looking for, so obviously I had to see if it still worked. Fast-forward an hour, I'm on the floor behind the television with a flashlight, surrounded by cables, trying to figure out which one goes where. I'm still thirsty, the kitchen's a mess, and somehow I've disconnected the entire house from the internet. But hey, I FOUND THE CHARGER!
+WhoDoctorK9 - Journey from Cardboard to Steam Frame
 
-6. "I'll be ready in five minutes!"
+* What first got you interested in VR, and what was your first VR experience?
 
-**TRANSLATION:** Okay, first of all, I genuinely BELIEVE I'll be ready in five minutes. That's the important part. Unfortunately, I still need to find my keys, figure out where I put my phone, and remember what I went upstairs for. Oh, and now that I'm finally dressed, I've suddenly remembered there's something I absolutely HAVE to do before we leave. Is it important? Probably not. Could it wait? Absolutely. Am I going to do it anyway? You bet. And please stop asking if I'm ready. Every time you ask, I have to stop what I'm doing to explain why I'm not ready, and now we're BOTH responsible for being late.
+* What was the first headset you upgraded to after Google Cardboard?
 
-7. "I'm fine with whatever you want to do."
+* Of all the headsets you've owned, which one impressed you the most and why?
 
-**TRANSLATION:** Please, for the love of everything, just make a decision. I've spent the entire day trying to convince my brain to do things that other people apparently just DO. My decision-making department is closed. Everyone's gone home. There's a little sign on the door that says, "Please try again tomorrow." So when I say I don't care what we do, I genuinely mean it. Just pick something. But not THAT. Or that. Actually, I don't really feel like doing that either. Look, I don't want to make the decision. I want YOU to magically figure out what I would have decided if I had the energy to decide it myself. Is that really so much to ask?
+* What's been the biggest game changer in VR technology for you personally?
 
-----------------------------------------------------------
+* What excites you most about the Steam Frame and the future of VR?
