@@ -16,14 +16,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Generate all manifests
         run: |
@@ -31,17 +28,17 @@ jobs:
           cd poster-slideshow || true
           ls -1 *.[jJ][pP][gG] *.[jJ][pP][eE][gG] *.[pP][nN][gG] *.[wW][eE][bB][pP] 2>/dev/null > posters.txt || true
           cd ..
-          
+
           # Generate music manifest (case-insensitive for .mp3 or .MP3)
           cd music || true
           ls -1 *.[mM][pP]3 2>/dev/null > music.txt || true
           cd ..
-          
+
           # Generate sfx manifest (case-insensitive)
           cd sfx || true
           ls -1 *.[mM][pP]3 2>/dev/null > sfx.txt || true
           cd ..
-          
+
           # Generate group-photos manifest (excluding 'past' directory)
           cd group-photos || true
           find . -maxdepth 1 -type f -name "*.[jJ][pP][gG]" -o -name "*.[jJ][pP][eE][gG]" -o -name "*.[pP][nN][gG]" -o -name "*.[wW][eE][bB][pP]" 2>/dev/null | sed 's|^\./||' > photos.txt || true
@@ -70,13 +67,20 @@ jobs:
           # cp -r js dist/ || true
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: 'dist'
 
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
