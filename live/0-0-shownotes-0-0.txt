@@ -5,168 +5,139 @@ Episode #107
 => Opening Act  - 10 mins
 => Host Intros - 1 min
 => Socials & Picture - 5 mins 
-=> Interview with JoeSneaker - 10 mins
-=> The Naughty List - 10 mins
-=> Who's Sleigh Is It Anyway? - 10 mins
-=> What Would Dan Do - 10 mins
-=> Statics Hot Mic - 5 mins
+=> Interview with OptiC - 15 mins
+=> Christmas Google Or Bigjon - 5-10 mins
+=> Christmas Sell It In A Minute - 5 mins
+=> Christmas VR-Libs - 5-10 mins
+=> Statics Hot Mic - 5 mins (?)
 => Picture - 5 
 => Sign off - This has been The VR Late Show. Until next time... Reconsider your life choices.
 
 Game winners: BigRadz67, Glenn, KrayKray, JoeBlinky, netguy503, mikeboutquest1, Tattt2me,
 
----------------------------------------
-Interview with JoeSneaker
+---------------------------------------------
+North Pole News Network
 
-1. You've spent years exploring virtual reality and connecting with different communities. What originally drew you to social VR?
+Opening
+KITTY: Good evening, and welcome to the North Pole News Network, where our journalistic integrity is about as solid as a gingerbread house in a rainstorm. I'm kitty.
 
-2. Through your YouTube channel, you've documented community events, world builders and virtual spaces, some of which no longer exist. What inspired you to start documenting and preserving those memories?
+JON: And I'm Jon.
 
-3. Looking through your earlier YouTube content, it's clear that music was a passion of yours long before your VR productions. Where did your passion for music begin?
+KITTY: We're bringing you the latest developments from the North Pole, where tensions are rising just days before Christmas. Our thoughts are with the elves during this incredibly difficult quarter.
 
-4. You were there for the final moments of the original Altspace. What did it mean to you to step back into Altspace three years later?
+JON: Let's get to tonight's headlines.
 
-5. Having experienced different social VR platforms and explored emerging technologies over the years, where do you see social VR heading?
+KITTY: Rudolph the Red-Nosed Reindeer is threatening to strike after discovering that he's the only member of Santa's transportation team providing his own lighting equipment. Rudolph is demanding compensation for years of unpaid electrical services, as well as damages for workplace bullying. The other reindeer have issued a statement claiming their previous behaviour was taken out of context and that they have always supported diversity in nose colour.
 
----------------------------------------
-Elf on the Shelf: The Naughty List Early Release
+JON: Funny how that changed when they needed him.
 
-DAN: “Ladies and gentlemen, Santa has been watching you all year. And apparently, what happens in VR does NOT stay in VR.”
+KITTY: Isn't it just?
 
-KITTY: “We’ve been authorized by the North Pole to release a highly confidential list of offenses committed throughout the virtual reality community.”
+KITTY: Santa Claus is facing growing criticism over his controversial surveillance program. Privacy advocates are questioning how one man has obtained the sleeping schedules and behavioural records of millions of children without their consent. When approached for comment, Santa insisted that he knows when you're awake.
 
-DAN: “If you start feeling personally attacked tonight… there’s probably a reason.”
+JON: That's creepy as fuck.
 
-KITTY: “Let’s find out who’s getting presents and who’s getting coal. We won’t be naming names, but you know who you are!”
+KITTY: Legal experts agree.
 
-Santa’s 15 VR Naughty List Offenses
+KITTY: The North Pole is experiencing an unprecedented housing crisis as the average price of a two-bedroom gingerbread house continues to rise. One property recently sold for three times its asking price despite significant gumdrop damage, questionable icing foundations and evidence that someone had eaten part of the downstairs bathroom. The listing described it as a charming fixer-upper with motivated sellers.
 
-The Virtual Homewrecker — Flirting with someone until their significant other joins the instance, then suddenly pretending you’re just friends.
+JON: Was there a home inspection?
 
-The Professional Mute — Staying muted throughout an entire conversation, then unmuting just to announce you’re leaving.
+KITTY: Unfortunately, the inspector ate the supporting wall.
 
-The Phantom RSVP — Signing up for every community event and never showing up to a single one.
+KITTY: An Elf on the Shelf has been placed on administrative leave following allegations of inappropriate workplace conduct. The elf reportedly moved himself into increasingly compromising positions, blamed several incidents on household pets and maintained unauthorized surveillance of a family for approximately 24 days. Management has described the situation as deeply concerning.
 
-The Virtual Exhibitionist — Finding any excuse to demonstrate how much jiggle physics your new avatar has.
+JON: Has the elf said anything?
 
-The Main Character — Turning somebody else’s birthday party into a three-hour discussion about your personal problems.
+KITTY: No. He's sitting on top of a refrigerator refusing to cooperate.
 
-The Mirror Narcissist — Spending an entire social gathering staring at yourself in the mirror instead of socializing.
+KITTY: Diplomatic relations have broken down at a family Christmas dinner after an aunt asked a single relative when they planned on settling down. Negotiations deteriorated further when an uncle brought up politics and someone's mother made a comment about portion sizes. The family dog is currently the only individual maintaining positive relations with all parties.
 
-The Serial VR Dater — Having a different soulmate every other week and introducing each one as your forever person.
+JON: Will they be back next year?
 
-The Unwanted DJ — Blasting music through your microphone that absolutely nobody asked to hear.
+KITTY: Several relatives have already announced that they're not doing this again.
 
-The Drunken Philosopher — Having six drinks and suddenly becoming an expert on relationships, politics, and the meaning of life.
+JON: So, yes.
 
-The Avatar Catfish — Looking like a Greek god in VR while sitting at home in stained pajamas eating pizza rolls.
+KITTY: Frosty the Snowman has announced that he will be relocating to northern Canada amid concerns about rising temperatures. Frosty initially dismissed concerns regarding his physical condition before losing approximately 30 percent of his body mass during a press conference. His management team insists he's simply going through a period of personal growth.
 
-The Personal Space Invader — Standing so close to someone’s avatar that they can practically taste your virtual breath.
+JON: Growth?
 
-The Community Double Agent — Saying you hate drama while maintaining a comprehensive archive of Discord screenshots.
+KITTY: His publicist has asked that we respect his privacy during this transition.
 
-The Bedroom Broadcaster — Falling asleep with your microphone on and treating everyone to a live performance of your snoring.
+KITTY: Santa's workshop has announced that Christmas will be moving to a subscription-based model. Under the new system, the basic tier includes socks, an orange and one mildly disappointing gift. Christmas Premium includes personalized presents, priority delivery and the removal of up to three naughty list violations per year. Families wishing to experience an ad-free Christmas morning will need to upgrade to Christmas Premium Plus.
 
-The Virtual Sugar Baby — Suddenly becoming extra affectionate when someone mentions they can buy you an avatar.
+JON: Can I cancel at any time?
 
-The ERP Amnesiac — Waking up the following morning and desperately checking your friends list to figure out what happened last night.
+KITTY: Absolutely. Simply contact customer service between December 26th and December 27th, during their regular business hours of 4:00 to 4:07 a.m.
 
-Closing Script
+KITTY: Mall Santas across the country are demanding hazard pay following an increase in beard-related injuries and exposure to unidentified sticky substances. One veteran Santa described the working conditions as emotionally exhausting, citing a six-year-old who requested a gaming PC, a pony and for his parents to stop arguing. Santa reportedly took his lunch break immediately afterward.
 
-Kitty rolls up the Naughty List while Dan looks disapprovingly into the audience.
+JON: I'd need a drink.
 
-KITTY: “Now, Christmas isn’t here just yet. There’s still time to correct your ways, redeem yourselves, and get back on Santa’s Nice List.”
+KITTY: The six-year-old has since requested a different Santa.
 
-DAN: “But let’s be honest, most of you probably deserve something considerably worse than coal. Nevertheless, you dysfunctional little degenerates will always have a special place in my heart.”
+KITTY: Santa Claus has reportedly joined Altspace in an effort to expand his operations into virtual reality. However, his account has come under review following multiple complaints that he entered private residences without permission, delivered unsolicited items and repeatedly encouraged users to sit on his lap. Santa has defended his actions, claiming he's been doing this for hundreds of years without incident.
 
-KITTY: “And a permanent place in Santa’s surveillance footage.”
+JON: Did he open a ticket?
 
-DAN: “Remember, be good, be kind, and if you absolutely must be naughty…”
+KITTY: Yes. He was advised that being on his own nice list does not exempt him from the community guidelines.
 
-KITTY: “…at least turn your microphone off!”
+KITTY: Finally, officials have issued an emergency warning for individuals who have purchased absolutely no Christmas gifts despite having approximately eleven months to prepare. Experts predict significant increases in panic buying, questionable gift decisions and the phrase, "It hasn't arrived yet." Authorities are also monitoring a suspicious rise in empty gift bags containing tissue paper and promises. Jon, have you finished your Christmas shopping?
 
-DAN & KITTY: “Merry Christmas, you filthy little elves!”
+JON: I didn't come here to be attacked.
 
-Both elves wave to the audience and take a bow.
+KITTY: Okay. That concludes tonight's broadcast from the North Pole News Network.
 
-------------------------------------
-Who's Sleigh Is It Anyway?
+JON: We'll be back when we make more shit up.
 
-Christmas Scenes from a Hat - 5 mins 
+KITTY: Until then, stay warm, stay festive, and remember that Santa is watching.
 
-Each volunteer gives a response to the scenario. May not use all 10.
+JON: Which is still creepy as fuck.
 
-1. Things you don't want to hear Santa say as he's coming down your chimney.
-2. Things you can say about your Christmas tree but not your significant other.
-3. The real reasons Rudolph wasn't allowed to join in any reindeer games.
-4. Christmas gifts that are guaranteed to get you divorced.
-5. Things you shouldn't say when meeting your partner's family for Christmas dinner.
-6. Things overheard at the North Pole's annual drunken Christmas party.
-7. Inappropriate things to write inside a Christmas card.
-8. The worst possible things to hear from inside a wrapped Christmas present.
-9. The moment Santa realized he needed a new career.
-10. Things Santa says when he thinks nobody can hear him.
+BOTH: Merry Christmas!
 
+---------------------------------------------
+OptiC Interview
 
+Jon - Before we get into anything else, let's settle something once and for all. It's Optic, not Opti-C or Optic-C. Where did the name come from, and what's the story behind the capital C?
 
-Santa, Change That! - 5-8 mins
+Kitty - Tell us a little about yourself, what you have going on etc.
 
-Volunteers are acting this out amongst each other. May not use all 3.
+Jon - Take us back to your first experience in social VR. What brought you here in the first place, and at what point did you realize this was going to become a bigger part of your life?
 
-* The North Pole Disaster: Santa and two elves have an emergency meeting after discovering that something has gone horribly wrong with this year's Christmas preparations.
+Jon - Some of your creations were featured alongside Cause's and Artsy's in the launch of HTC's VIVERSE SDK. How did that opportunity come about, and what has been your most unexpected experience since getting involved in VR?
 
-*The Replacement Rudolph: Santa and Mrs. Claus interview an extremely questionable candidate to replace Rudolph.
+Kitty - When I first approached you about doing this interview, your immediate instinct was to shine a spotlight on other creators. What excites you most about watching other builders come onto the scene and develop their own styles?
 
-*The Christmas Intervention: Mrs. Claus and an elf stage an intervention for Santa over a problem that's been getting progressively worse.
+Jon - If we put world building aside for a moment, what's something about you that might surprise the people who think they know you in VR?
 
---------------------------------------
-What Would Dan Do?
+---------------------------------------------------
 
-DAN: “Ladies and gentlemen, we’ve all heard of WWJD — What Would Jesus Do? But let’s be real, most of us aren’t exactly living up to those standards.”
+Christmas VR-Libs
 
-“That’s why tonight, we’re introducing WWDD — What Would Dan Do? But here’s the twist: YOU are making the decisions!”
+It was Christmas Eve in Altspace, and OptiC had spent 14 hours building a giant [NOUN] instead of a Christmas tree.
 
-“I’m going to present you with some real-life situations that will put your morality to the ultimate test. Will you take the righteous path, succumb to temptation, or reveal the horrible little demon living inside you?”
+Cause arrived dressed as a [ADJECTIVE] elf, handing out [PLURAL NOUN] to everyone who joined the instance.
 
-“Let’s find out who’s going to heaven and who’s taking the express elevator to hell!”
+Meanwhile, Giggley was spotted chasing a [COLOUR] reindeer while screaming, "[RANDOM PHRASE]!"
 
-Dan ventures into the audience with his microphone.
+Fire had volunteered to cook Christmas dinner but accidentally set fire to the [NOUN]. When questioned, Fire blamed it on [RIDICULOUS EXCUSE].
 
-15 Tests of Morality
+Zephii arrived wearing nothing but [ITEM OF CLOTHING] and announced that this was a perfectly acceptable Christmas outfit in VR.
 
-The Undeserved Promotion — Your coworker takes credit for your hard work and receives the promotion you desperately wanted. A week later, your boss asks you privately whether you think they’re competent enough for the position.
+Divine attempted to lead everyone in singing a beautiful Christmas carol called "[RIDICULOUS SONG TITLE]," but stopped when Khalima started aggressively [VERB ENDING IN ING] in front of the stage.
 
-The Ugly Baby — Your friend proudly introduces you to their newborn baby. It’s quite possibly the ugliest baby you’ve ever seen. They look you in the eyes and ask, “Isn’t my baby beautiful?”
+Suddenly, Vanquish3r descended from the ceiling riding a giant [ANIMAL], claiming to be Santa's replacement.
 
-The Revenge Opportunity — Someone who relentlessly bullied you throughout high school is sitting across from you at a job interview. You’re the hiring manager, and they’re desperate for work.
+Everyone gathered around to exchange gifts. OptiC received [USELESS OBJECT], Cause received a lifetime supply of [FOOD], and Giggley received a restraining order from the reindeer.
 
-The Accidental Payment — A cashier accidentally gives you $100 more than you’re owed. You’re struggling financially, and they haven’t noticed.
+The evening ended when Fire attempted to fix the Christmas lights by [VERB ENDING IN ING], causing everyone on Quest to crash simultaneously.
 
-The Conspiracy Theorist — You’re at a party with someone who’s spent the last 20 minutes passionately explaining why the government controls the weather and the moon landing was fake. They won’t stop talking.
+Divine looked around at the remaining three people and whispered, "[RANDOM PHRASE]."
 
-The Forbidden Phone — Your significant other leaves their unlocked phone beside you. A message pops up from someone you don’t recognize saying, “I miss what we did last night.”
+And that, ladies and gentlemen, is why none of these people are allowed to organize Christmas ever again.
 
-The Terrible Karaoke Singer — Your friend absolutely butchers a song at karaoke and receives an awkward round of applause. They come over and ask if you think they’re talented enough to pursue singing professionally.
+---------------------------------------------------
 
-The Cheating Neighbor — You catch your married neighbor passionately kissing someone who definitely isn’t their spouse. The following morning, their spouse invites you over for coffee.
 
-The Parking Spot — You’ve been waiting ten minutes for a parking spot when someone swoops in and steals it. They smirk at you as they walk away. You’ll be alone with their car for the next few minutes.
-The Expensive Dinner — Your friends ordered lobster, steaks, appetizers, and several cocktails. You ordered a salad and water. When the $600 bill arrives, everyone insists on splitting it evenly.
-
-The Bathroom Gossip — You’re sitting in a bathroom stall when two of your friends walk in and start viciously gossiping about you. They have absolutely no idea you’re sitting three feet away.
-
-The Loud Neighbor — Your inconsiderate neighbor kept you awake partying until 4 a.m., despite your repeated complaints. It’s now 7 a.m., and you conveniently own a very loud leaf blower.
-
-The Drunken Confession — Your friend gets extremely drunk at a party and reveals all the horrible things your other friends secretly say about you. Everyone is getting together for brunch tomorrow.
-
-The Inheritance — A wealthy relative you absolutely despise reveals that you’re inheriting their entire fortune. The catch? They now expect you to spend every weekend with them.
-
-The Bathroom Gossip — You’re sitting in a bathroom stall when two of your friends walk in and start viciously gossiping about you. They have absolutely no idea you’re sitting three feet away.
-
-The Final Judgment
-
-Captain Dan judges each audience member’s response.
-
-😇 Heavenly — “Your halo remains intact!”
-😈 Sinfully Questionable — “Heaven is reviewing your application.”
-🔥 Absolutely Demonic — “Satan has reserved your seat!”
