@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "episode": "Example Episode",
+  "rounds": [
+    {
+      "question": "Name something people do when they forget their microphone is on in VR.",
+      "surveyCount": 100,
+      "answers": [
+        { "text": "Talk to themselves", "points": 35 },
+        { "text": "Eat loudly", "points": 30 },
+        { "text": "Talk to their pets", "points": 20 },
+        { "text": "Sing", "points": 15 }
+      ]
+    },
+    {
+      "question": "Name something a VR player might blame on tracking.",
+      "surveyCount": 100,
+      "answers": [
+        { "text": "Falling over", "points": 45 },
+        { "text": "Accidentally hitting someone", "points": 35 },
+        { "text": "Dropping an object", "points": 20 }
+      ]
+    }
+  ]
+}
